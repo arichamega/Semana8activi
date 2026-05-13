@@ -22,6 +22,6 @@ class MainActivity : ComponentActivity() {
                 // Iniciamos la navegación de la app
                 AppNavigation(authViewModel)
             }
-        }
+        }//
     }
 }
